@@ -1,0 +1,44 @@
+# iOS Automation Framework Configuration
+
+# WebDriverAgent Settings
+wda:
+  bundle_id: "com.facebook.WebDriverAgentRunner"
+  port: 8100
+  local_port: 8100
+  connection_timeout: 60
+  command_timeout: 120
+
+# Device Settings
+device:
+  install_timeout: 180
+  launch_timeout: 30
+  implicit_wait: 10
+
+# Appium Settings (optional, for advanced usage)
+appium:
+  host: "127.0.0.1"
+  port: 4723
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/automation.log"
+
+# Paths
+paths:
+  wda_path: "~/.ios_automation/WebDriverAgent"
+  screenshots: "./screenshots"
+  logs: "./logs"
+  apps: "./apps"
+  ui_dumps: "./ui_dumps"
+
+# Retry Settings
+retry:
+  max_attempts: 3
+  delay: 1.0
+
+# Performance
+performance:
+  screenshot_quality: "high"
+  ui_dump_timeout: 30

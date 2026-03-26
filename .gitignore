@@ -1,0 +1,98 @@
+# iOS Automation Framework - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# UI Dumps
+ui_dumps/
+*.json
+*.xml
+
+# Apps
+apps/
+*.ipa
+*.app
+
+# Configuration (if contains secrets)
+config/local_config.yaml
+config/secrets.yaml
+
+# iOS specific
+*.mobileprovision
+*.p12
+*.cer
+*.certSigningRequest
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test results
+.pytest_cache/
+htmlcov/
+.coverage
+.tox/
+.nox/
+
+# WebDriverAgent (managed by installer)
+.ios_automation/
+
+# System
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Environment
+.env
+.env.local

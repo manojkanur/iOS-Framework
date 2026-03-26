@@ -1,0 +1,42 @@
+# iOS Automation Framework Dependencies
+
+# Appium Python Client - iOS automation
+Appium-Python-Client>=3.1.0
+
+# WebDriver utilities
+selenium>=4.15.0
+
+# HTTP client for WebDriverAgent
+requests>=2.31.0
+
+# Image processing
+Pillow>=10.1.0
+
+# Configuration management
+PyYAML>=6.0.1
+
+# Command line interface
+click>=8.1.7
+
+# Logging and utilities
+colorama>=0.4.6
+python-dateutil>=2.8.2
+
+# Device communication
+pymobiledevice3>=2.0.0
+
+# JSON processing
+jsonschema>=4.20.0
+
+# Testing utilities (optional)
+pytest>=7.4.3
+pytest-timeout>=2.2.0
+
+# Retry mechanisms
+tenacity>=8.2.3
+
+# USB device detection
+pyusb>=1.2.1
+
+# Process management
+psutil>=5.9.6
